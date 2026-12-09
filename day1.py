@@ -22,3 +22,4 @@ print(iris.target_names)
 
 print("Shape of X:", X.shape)
 print("Shape of y:", y.shape)
+print()
